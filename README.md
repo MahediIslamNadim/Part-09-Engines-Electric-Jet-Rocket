@@ -1,6 +1,6 @@
 # Part 09: Engines — Electric, Jet & Rocket (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `BLDC Motor`, `ESC & FOC`, `Jet Engine & Turbofan`, `Rocket Equation`, এবং `EV Inverter & Regenerative Braking` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `BLDC Motor`, `ESC & FOC`, `Jet Engine & Turbofan`, `Rocket Equation`, `EV Inverter & Regenerative Braking`, এবং `LiPo vs LiFePO4 & Ion Thrusters` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -9,3 +9,4 @@
 - **Lesson 03:** [Rocket Equation, Staging ও পৃথিবীর অভিকর্ষ ছাড়িয়ে মহাকাশে যাত্রা](03-rockets-and-space-propulsion/lesson-03-rocket-equation-staging-and-escaping-gravity.md) | [অডিও স্ক্রিপ্ট](03-rockets-and-space-propulsion/lesson-03-audio-script.txt)
 - **Lesson 04:** [Jet Engine, Turbofan ও Afterburner — বিমান শব্দের চেয়েও দ্রুত ওড়ে কীভাবে?](02-jet-engines-and-turbines/lesson-04-jet-engines-turbofan-afterburner-and-sound-barrier.md) | [অডিও স্ক্রিপ্ট](02-jet-engines-and-turbines/lesson-04-audio-script.txt)
 - **Lesson 05:** [Electric Vehicle, Inverter ও Regenerative Braking](05-regenerative-braking-and-evs/lesson-05-ev-powertrain-inverter-and-regenerative-braking.md) | [অডিও স্ক্রিপ্ট](05-regenerative-braking-and-evs/lesson-05-audio-script.txt)
+- **Lesson 06:** [LiPo, LiFePO4, Solid-State Battery ও Ion Thruster](06-battery-chemistries-and-future-propulsion/lesson-06-lifepo4-vs-lipo-solid-state-and-ion-thrusters.md) | [অডিও স্ক্রিপ্ট](06-battery-chemistries-and-future-propulsion/lesson-06-audio-script.txt)
