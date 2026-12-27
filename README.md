@@ -1,6 +1,6 @@
 # Part 09: Engines — Electric, Jet & Rocket (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `BLDC Motor`, `ESC & FOC`, `Jet Engine & Turbofan`, `Rocket Equation`, `EV Inverter & Regenerative Braking`, `LiPo vs LiFePO4 & Ion Thrusters`, `Reusable Rockets & Orbital Mechanics`, `Ramjet, Scramjet & Re-entry Heat Shields`, `Linear Motors, Maglev & Nuclear Thermal Rockets`, `Hydrogen Fuel Cells, Electric Aircraft & Cryogenic Propulsion`, এবং `Axial-Flux Motors, Superconductors & Solar Sail Propulsion` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `BLDC Motor`, `ESC & FOC`, `Jet Engine & Turbofan`, `Rocket Equation`, `EV Inverter & Regenerative Braking`, `LiPo vs LiFePO4 & Ion Thrusters`, `Reusable Rockets & Orbital Mechanics`, `Ramjet, Scramjet & Re-entry Heat Shields`, `Linear Motors, Maglev & Nuclear Thermal Rockets`, `Hydrogen Fuel Cells, Electric Aircraft & Cryogenic Propulsion`, `Axial-Flux Motors, Superconductors & Solar Sail Propulsion`, এবং `Hall-Effect Thrusters, Plasma Propulsion & Deep-Space Flight` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -15,3 +15,4 @@
 - **Lesson 09:** [Linear Motor, Maglev ট্রেন ও Nuclear Thermal Rocket — চাকা ছাড়া গতি ও মঙ্গলযাত্রার প্রপালশন](09-maglev-linear-motors-and-nuclear-propulsion/lesson-09-linear-motors-maglev-railguns-and-nuclear-thermal-rockets.md) | [অডিও স্ক্রিপ্ট](09-maglev-linear-motors-and-nuclear-propulsion/lesson-09-audio-script.txt)
 - **Lesson 10:** [Hydrogen Fuel Cell, Electric Aircraft ও Cryogenic Propulsion — ভবিষ্যতের শূন্য-কার্বন উড্ডয়ন](10-hydrogen-fuel-cells-and-hybrid-aviation/lesson-10-hydrogen-fuel-cells-electric-aircraft-and-cryogenic-propulsion.md) | [অডিও স্ক্রিপ্ট](10-hydrogen-fuel-cells-and-hybrid-aviation/lesson-10-audio-script.txt)
 - **Lesson 11:** [Axial-Flux Motor, Superconducting Magnet ও Solar Sail — পরবর্তী প্রজন্মের ইলেকট্রিক মোটর ও জ্বালানিবিহীন মহাকাশ যাত্রা](11-axial-flux-motors-superconductors-and-advanced-propulsion/lesson-11-axial-flux-motors-superconductors-and-solar-sail-propulsion.md) | [অডিও স্ক্রিপ্ট](11-axial-flux-motors-superconductors-and-advanced-propulsion/lesson-11-audio-script.txt)
+- **Lesson 12:** [Hall-Effect Thruster, Plasma Propulsion ও Interstellar Flight — Starlink স্যাটেলাইট থেকে গভীর মহাকাশের ইঞ্জিন](12-hall-effect-thrusters-fusion-propulsion-and-deep-space/lesson-12-hall-effect-thrusters-plasma-propulsion-and-deep-space.md) | [অডিও স্ক্রিপ্ট](12-hall-effect-thrusters-fusion-propulsion-and-deep-space/lesson-12-audio-script.txt)
