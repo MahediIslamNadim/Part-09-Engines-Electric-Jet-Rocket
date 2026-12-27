@@ -1,6 +1,6 @@
 # Part 09: Engines — Electric, Jet & Rocket (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `BLDC Motor`, `ESC & FOC`, `Jet Engine & Turbofan`, `Rocket Equation`, `EV Inverter & Regenerative Braking`, `LiPo vs LiFePO4 & Ion Thrusters`, `Reusable Rockets & Orbital Mechanics`, `Ramjet, Scramjet & Re-entry Heat Shields`, এবং `Linear Motors, Maglev & Nuclear Thermal Rockets` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `BLDC Motor`, `ESC & FOC`, `Jet Engine & Turbofan`, `Rocket Equation`, `EV Inverter & Regenerative Braking`, `LiPo vs LiFePO4 & Ion Thrusters`, `Reusable Rockets & Orbital Mechanics`, `Ramjet, Scramjet & Re-entry Heat Shields`, `Linear Motors, Maglev & Nuclear Thermal Rockets`, এবং `Hydrogen Fuel Cells, Electric Aircraft & Cryogenic Propulsion` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -13,3 +13,4 @@
 - **Lesson 07:** [Reusable Rockets, Propulsive Landing ও Orbital Mechanics](07-reusable-rockets-and-orbits/lesson-07-reusable-rockets-propulsive-landing-and-orbital-mechanics.md) | [অডিও স্ক্রিপ্ট](07-reusable-rockets-and-orbits/lesson-07-audio-script.txt)
 - **Lesson 08:** [Ramjet, Scramjet, Hypersonic গতি ও মহাকাশযানের Heat Shield](08-high-speed-propulsion-and-thermal-protection/lesson-08-ramjet-scramjet-heat-shields-and-reentry-physics.md) | [অডিও স্ক্রিপ্ট](08-high-speed-propulsion-and-thermal-protection/lesson-08-audio-script.txt)
 - **Lesson 09:** [Linear Motor, Maglev ট্রেন ও Nuclear Thermal Rocket — চাকা ছাড়া গতি ও মঙ্গলযাত্রার প্রপালশন](09-maglev-linear-motors-and-nuclear-propulsion/lesson-09-linear-motors-maglev-railguns-and-nuclear-thermal-rockets.md) | [অডিও স্ক্রিপ্ট](09-maglev-linear-motors-and-nuclear-propulsion/lesson-09-audio-script.txt)
+- **Lesson 10:** [Hydrogen Fuel Cell, Electric Aircraft ও Cryogenic Propulsion — ভবিষ্যতের শূন্য-কার্বন উড্ডয়ন](10-hydrogen-fuel-cells-and-hybrid-aviation/lesson-10-hydrogen-fuel-cells-electric-aircraft-and-cryogenic-propulsion.md) | [অডিও স্ক্রিপ্ট](10-hydrogen-fuel-cells-and-hybrid-aviation/lesson-10-audio-script.txt)
